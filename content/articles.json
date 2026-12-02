@@ -779,6 +779,26 @@
     "takeaway": "Choose one useful centerpiece, add a personal detail, and count every cost before buying the bundle.",
     "sections": [
       {
+        "heading": "How can I split a $250 Christmas budget?",
+        "paragraphs": [
+          "Suppose your household has $250 set aside, four people to buy for and one shared meal to host. Enter these five amounts in the free Christmas planner. The numbers are a worked example you can change."
+        ],
+        "bullets": [
+          "Gifts $120. Set four $30 envelopes. In each envelope, count the gift, tax, wrapping and any delivery.",
+          "Food and hosting $65. Check the pantry before buying the missing ingredients for the shared meal.",
+          "Travel $20. Reserve it for the trip to the gathering.",
+          "Activities and decorations $25. Choose one outing or use this amount for supplies.",
+          "Cushion $20. Leave it unassigned until checkout or a change of plans."
+        ]
+      },
+      {
+        "heading": "What if delivery puts one gift over budget?",
+        "paragraphs": [
+          "A $24 gift, $2 in tax and $7 for delivery totals $33. That exceeds one $30 envelope by $3. If free pickup works for a trip you already planned, the total becomes $26 and the envelope has $4 left. If pickup adds a new trip, compare that travel cost first.",
+          "With $250 already saved and no extra income planned, the five categories above are fully funded. With $200 saved, the same plan has a $50 gap. Try a lower gift limit of $25 per person to trim $20, then choose whether to reduce other categories or wait until you have the remaining $30."
+        ]
+      },
+      {
         "heading": "Start with a moment they would enjoy",
         "paragraphs": [
           "A small gift bundle works when its pieces belong together. Think of a moment the recipient enjoys: reading on the sofa, making something at the kitchen table, taking a winter walk, or cooking a familiar recipe. That gives you a useful theme without turning your shopping list into a hunt for matching products.",
@@ -843,7 +863,7 @@
       "christmas-savings-plan"
     ],
     "datePublished": "2026-11-07",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-01",
     "sourcesChecked": "2026-11-07"
   },
   {
